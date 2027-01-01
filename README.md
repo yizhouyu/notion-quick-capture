@@ -58,7 +58,6 @@
 - Token 是 Notion 的 integration secret(`ntn_` 开头),在 **[notion.so/my-integrations](https://www.notion.so/my-integrations)** → 点开 `quick-capture` 那个 integration → Configuration → **Internal Integration Secret** → Show / Copy
 - **忘了或泄露了**:同一页面可以 **Refresh** 生成新 secret(旧的立即作废),然后在两台手机的 app → Global Variables → `notion_token` 里换成新值
 - **第一次建**:New integration → workspace 选书单/数据库所在的那个 → 建完后,去 Notion 里「What we've done together」页面 → 右上 ⋯ → **Connections** → 添加这个 integration(**只连这一个页面**,最小权限:手机丢了也只暴露这一个库)
-- 注意:Mac 上 `~/.config/notion/token` 是另一个**全量权限** token(Claude 数据搬运用),和手机这个不是同一个,不要混用
 
 ## 改配置
 
